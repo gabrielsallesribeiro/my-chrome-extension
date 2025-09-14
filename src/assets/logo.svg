@@ -1,0 +1,18 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g>
+<ellipse cx="256" cy="256" rx="200" ry="180" fill="#5B5563"/>
+<ellipse cx="256" cy="256" rx="120" ry="100" fill="#6E6880"/>
+<ellipse cx="256" cy="256" rx="60" ry="50" fill="#5B5563"/>
+<ellipse cx="120" cy="120" rx="40" ry="60" fill="#5B5563"/>
+<ellipse cx="392" cy="120" rx="40" ry="60" fill="#5B5563"/>
+<ellipse cx="80" cy="320" rx="40" ry="60" fill="#5B5563"/>
+<ellipse cx="432" cy="320" rx="40" ry="60" fill="#5B5563"/>
+<ellipse cx="256" cy="256" rx="180" ry="160" fill="#6E6880"/>
+<ellipse cx="256" cy="256" rx="100" ry="80" fill="#5B5563"/>
+<ellipse cx="256" cy="256" rx="40" ry="30" fill="#6E6880"/>
+<ellipse cx="180" cy="180" rx="20" ry="30" fill="#F9C9D2"/>
+<ellipse cx="332" cy="180" rx="20" ry="30" fill="#F9C9D2"/>
+<ellipse cx="200" cy="220" rx="10" ry="15" fill="#000"/>
+<ellipse cx="312" cy="220" rx="10" ry="15" fill="#000"/>
+</g>
+</svg>
