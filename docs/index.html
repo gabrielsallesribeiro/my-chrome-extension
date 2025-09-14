@@ -2,27 +2,152 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
-  <title>Dark Mode Toggle</title>
+  <title>🌙 Dark Mode Toggle</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #1f1c2c, #928dab);
+      color: #fff;
+      text-align: center;
+      padding: 40px;
+    }
+    header {
+      margin-bottom: 30px;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin: 0;
+    }
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      margin: 20px auto 40px;
+      max-width: 800px;
+    }
+    .feature {
+      flex: 1 1 200px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    .feature h3 {
+      margin-top: 0;
+      font-size: 1.2rem;
+    }
+    section {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 700px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      text-align: left;
+    }
+    section h2 {
+      margin-top: 0;
+      border-left: 4px solid #ffcc00;
+      padding-left: 10px;
+      font-size: 1.5rem;
+    }
+    code {
+      background: rgba(0,0,0,0.5);
+      padding: 2px 5px;
+      border-radius: 4px;
+      color: #ffcc00;
+      font-size: 0.95rem;
+    }
+    ol, ul {
+      margin-left: 20px;
+      line-height: 1.6;
+    }
+    a.download-btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 24px;
+      background: #ffcc00;
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+    a.download-btn:hover {
+      background: #ffe066;
+    }
+    footer {
+      margin-top: 40px;
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+    footer a {
+      color: #ffcc00;
+      text-decoration: none;
+    }
+  </style>
 </head>
 <body>
-  <h1>🌙 Dark Mode Toggle</h1>
-  <p>Extensão Chrome para ativar/desativar modo escuro em qualquer site.</p>
+  <header>
+    <h1>🌙 Dark Mode Toggle</h1>
+    <p>Extensão Chrome para alternar qualquer site entre tema claro e escuro.</p>
+  </header>
 
-  <h2>Instalação manual</h2>
-  <ol>
-    <li>Acesse <code>chrome://extensions</code></li>
-    <li>Ative o <strong>Developer mode</strong></li>
-    <li>Clique em <strong>Load unpacked</strong> e selecione a pasta do projeto</li>
-  </ol>
+  <!-- Features -->
+  <div class="features">
+    <div class="feature">
+      <h3>🌌 Modo Escuro</h3>
+      <p>Ative o tema escuro em qualquer página da web com apenas um clique.</p>
+    </div>
+    <div class="feature">
+      <h3>☀️ Modo Claro</h3>
+      <p>Desfaça a alteração e volte ao tema original facilmente.</p>
+    </div>
+    <div class="feature">
+      <h3>⚡ Rápido</h3>
+      <p>Ícone na barra do navegador para alternar instantaneamente.</p>
+    </div>
+    <div class="feature">
+      <h3>💾 Memória</h3>
+      <p>A extensão lembra sua última escolha mesmo após fechar o navegador.</p>
+    </div>
+  </div>
 
-  <h2>Permissões</h2>
-  <ul>
-    <li>storage</li>
-    <li>tabs</li>
-    <li>scripting</li>
-  </ul>
+  <!-- Instalação -->
+  <section>
+    <h2>⚙️ Instalação Manual</h2>
+    <ol>
+      <li>Acesse <code>chrome://extensions</code></li>
+      <li>Ative o <strong>Developer mode</strong></li>
+      <li>Clique em <strong>Load unpacked</strong> e selecione a pasta do projeto</li>
+    </ol>
+  </section>
 
-  <h2>Download</h2>
-  <p><a href="../releases/latest">📦 Baixar versão .zip</a></p>
+  <!-- Permissões -->
+  <section>
+    <h2>🔒 Permissões Necessárias</h2>
+    <ul>
+      <li><code>storage</code> — salvar sua preferência de tema</li>
+      <li><code>tabs</code> — identificar qual site está ativo</li>
+      <li><code>scripting</code> — injetar o CSS escuro na página</li>
+    </ul>
+  </section>
+
+  <!-- Download -->
+  <section style="text-align:center">
+    <h2>📦 Download</h2>
+    <a href="https://github.com/user-attachments/files/22322870/my-chrome-extension2.0.zip" class="download-btn">Baixar Extensão (.zip)</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Dark Mode Toggle ©️ 2025 | <a href="https://github.com/seuusuario/seurepo">GitHub</a></p>
+  </footer>
 </body>
 </html>
